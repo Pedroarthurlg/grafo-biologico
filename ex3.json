@@ -1,0 +1,43 @@
+{
+  "nome": "Exemplo 3 - Nicho de células-tronco",
+  "vertices": [
+    "S",
+    "P",
+    "R"
+  ],
+  "arestas": [
+    {
+      "origem": "S",
+      "destino": "S",
+      "type": "+",
+      "rate": "r_S"
+    },
+    {
+      "origem": "S",
+      "destino": "P",
+      "type": "-+",
+      "rate": "k_diff",
+      "Pos": [
+        "R"
+      ]
+    },
+    {
+      "origem": "P",
+      "destino": "R",
+      "type": "-",
+      "rate": "k_inh"
+    },
+    {
+      "origem": "R",
+      "destino": "R",
+      "type": "+",
+      "rate": "r_R"
+    },
+    {
+      "origem": "P",
+      "destino": "P",
+      "type": "-",
+      "rate": "d_P"
+    }
+  ]
+}
