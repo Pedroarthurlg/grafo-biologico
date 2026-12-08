@@ -1,0 +1,33 @@
+{
+  "nome": "Exemplo 2 - Feedback positivo com controle inibitório",
+  "vertices": [
+    "A",
+    "B"
+  ],
+  "arestas": [
+    {
+      "origem": "A",
+      "destino": "A",
+      "type": "+",
+      "rate": "r_A"
+    },
+    {
+      "origem": "A",
+      "destino": "B",
+      "type": "+",
+      "rate": "k1"
+    },
+    {
+      "origem": "B",
+      "destino": "A",
+      "type": "-",
+      "rate": "k2"
+    },
+    {
+      "origem": "B",
+      "destino": "B",
+      "type": "-",
+      "rate": "d_B"
+    }
+  ]
+}

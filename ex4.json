@@ -1,0 +1,15 @@
+{
+  "nome": "Exemplo 4 - Resposta imune a infecção viral",
+  "vertices": ["V", "I", "T", "C"],
+  "arestas": [
+    {"origem": "V", "destino": "I", "type": "+", "rate": "beta"},
+    {"origem": "I", "destino": "V", "type": "+", "rate": "p_V"},
+    {"origem": "I", "destino": "C", "type": "+", "rate": "k_C"},
+    {"origem": "C", "destino": "T", "type": "+", "rate": "k_T"},
+    {"origem": "T", "destino": "I", "type": "-", "rate": "k_kill"},
+    {"origem": "T", "destino": "T", "type": "+", "rate": "r_T", "Pos": ["C"]},
+    {"origem": "V", "destino": "V", "type": "-", "rate": "c_V"},
+    {"origem": "T", "destino": "T", "type": "-", "rate": "d_T"},
+    {"origem": "C", "destino": "C", "type": "-", "rate": "d_C"}
+  ]
+}
